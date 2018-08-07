@@ -1,0 +1,1 @@
+When I develop program to run over the server, I use redis sometimes. Unfortunately, I can not find a perfect redis client after a struggle. So, I write the redis client. I think it was a quite universal program.
